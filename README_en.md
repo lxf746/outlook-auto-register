@@ -154,6 +154,27 @@ REG_PROXY_RETRIES=6 python main.py --count 10 --concurrency 2 \
 python main.py --skip-login
 python main.py --no-mail-token
 ```
+### Recovery / proofs
+
+```bash
+OUTLOOK_RECOVERY_BACKEND=imap
+OUTLOOK_EXTERNAL_RECOVERY_POOL_FILE=/path/recovery_pool.txt
+OUTLOOK_RECOVERY_IMAP_HOST=imap.your-recovery-host.com
+
+OUTLOOK_RECOVERY_BACKEND=cf_domain
+OUTLOOK_CF_DOMAIN=your-domain.com
+OUTLOOK_CF_WORKER_API_URL=https://apimail.your-domain.com
+```
+
+Do **not** bulk-skip proofs in production (`OUTLOOK_SKIP_PROOFS=1` is debug-only).
+
+### Proxy pool · <a href="https://www.ipwo.net/?ref=githubregister"><u>IPWO</u></a> (residential)
+
+<a href="https://www.ipwo.net/?ref=githubregister"><img src="assets/screenshots/ipwo-banner.png" alt="IPWO residential proxy" width="100%" /></a>
+
+<a href="https://www.ipwo.net/?ref=githubregister"><u>https://www.ipwo.net/?ref=githubregister</u></a>
+
+IPWO residential proxies cover **195+** regions with static and rotating IPs, **HTTP / HTTPS / SOCKS5**, suited for account registration, browser automation, and web data workflows. **Group members:** no-threshold **2GB dynamic proxy** bonus. Discount code: **`0204`**
 
 ### Captcha self-test
 
@@ -180,28 +201,6 @@ python scripts/captcha_run_selftest.py
 | `outlook_rest` | Outlook REST API |
 | `login_exe` / `recovery` | Thunderbird scopes (seller-style) |
 | `dual` | Dual tokens: Graph + login SSO |
-
-### Recovery / proofs
-
-```bash
-OUTLOOK_RECOVERY_BACKEND=imap
-OUTLOOK_EXTERNAL_RECOVERY_POOL_FILE=/path/recovery_pool.txt
-OUTLOOK_RECOVERY_IMAP_HOST=imap.your-recovery-host.com
-
-OUTLOOK_RECOVERY_BACKEND=cf_domain
-OUTLOOK_CF_DOMAIN=your-domain.com
-OUTLOOK_CF_WORKER_API_URL=https://apimail.your-domain.com
-```
-
-Do **not** bulk-skip proofs in production (`OUTLOOK_SKIP_PROOFS=1` is debug-only).
-
-### Proxy pool · <a href="https://www.ipwo.net/?ref=githubregister"><u>IPWO</u></a> (residential)
-
-<a href="https://www.ipwo.net/?ref=githubregister"><img src="assets/screenshots/ipwo-banner.png" alt="IPWO residential proxy" width="100%" /></a>
-
-<a href="https://www.ipwo.net/?ref=githubregister"><u>https://www.ipwo.net/?ref=githubregister</u></a>
-
-IPWO residential proxies cover **195+** regions with static and rotating IPs, **HTTP / HTTPS / SOCKS5**, suited for account registration, browser automation, and web data workflows. **Group members:** no-threshold **2GB dynamic proxy** bonus. Discount code: **`0204`**
 
 ## Environment variables
 
